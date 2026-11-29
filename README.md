@@ -6,6 +6,9 @@
 
 ASP.NET MVC mimarisiyle geliştirilmiş, çok katmanlı ve modüler yapıda bir eğitim/örnek proje uygulamasıdır. Kullanıcı yönetimi, blog, mesajlaşma, bildirim, rol tabanlı yetkilendirme ve istatistiksel raporlama gibi temel işlevleri içerir.
 
+<img width="1913" height="937" alt="mvc" src="https://github.com/user-attachments/assets/ff4f4beb-efe6-438f-ad0e-1505a9489f2f" />
+
+
 ---
 
 ## 🚀 Özellikler
